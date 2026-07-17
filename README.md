@@ -90,8 +90,8 @@ browser.start()
 
 This will start a Bokeh application (standalone webserver) displaying all optimization results. Different results can be selected and viewed.
 
-It is possible possible to add further user-provided columns.
+It is possible to add further user-provided columns.
 When dealing with huge amounts of optimization results the number of results can be limited and the remaining results can be sorted by a user-provided function to allow for simple selection of the best results.
 
 ## Documentation
-Please refert to the Wiki for further documentation: https://github.com/verybadsoldier/backtrader_plotting/wiki
+Please refer to the Wiki for further documentation: https://github.com/verybadsoldier/backtrader_plotting/wiki
